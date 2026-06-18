@@ -1,0 +1,6 @@
+{
+  "name": "AK Automobiles",
+  "description": "Premium multi-brand two-wheeler mechanic workshop, genuine spare parts provider and diagnostics expert with 20 years of craftsmanship experience in Bangalore.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
